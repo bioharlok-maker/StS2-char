@@ -11,5 +11,6 @@
   "size": 93934,
   "parts": [
     "characters/WolfOpera/WolfOpera-0.2.0.zip.001"
-  ]
+  ],
+  "replaces": []
 }
