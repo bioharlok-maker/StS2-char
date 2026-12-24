@@ -1,16 +1,16 @@
 {
   "id": "WolfOpera",
   "name": "Вовча опера",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": "Wolf Opera",
   "description": "Арія керує зграєю вовків. Оберіть одну з трьох спеціалізацій, позначайте здобич картами й залякуйте ворогів. 80 карт, 10 реліквій, 3 зілля. Лише соло.",
   "image": "characters/WolfOpera/preview.png",
   "character_id": "ARIA_HERO",
   "min_game_version": "0.115.0",
-  "sha256": "7c2a63ffc8906767a06a16bdaab6f286cfa6041248b442f47ccf1f9d05245133",
-  "size": 93934,
+  "sha256": "2632424e48d58dd6480eee6a848f809aa4ed71836ce14952a200985c13ee1b03",
+  "size": 95623,
   "parts": [
-    "characters/WolfOpera/WolfOpera-0.2.0.zip.001"
+    "characters/WolfOpera/WolfOpera-0.3.0.zip.001"
   ],
   "replaces": []
 }
