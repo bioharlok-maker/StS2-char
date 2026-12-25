@@ -15,5 +15,13 @@
     "characters/WolfOpera/WolfOpera-0.8.0.zip.003",
     "characters/WolfOpera/WolfOpera-0.8.0.zip.004"
   ],
-  "replaces": []
+  "replaces": [],
+  "gallery": {
+    "data": "characters/WolfOpera/gallery.zip",
+    "data_sha256": "7416519e3ce394b5a2687cf81b62ee8bc06801b5588beed4c2250bb36e649c0c",
+    "motion": "characters/WolfOpera/motion.zip",
+    "motion_sha256": "6af1e49ca3129b330350a34db647a5a6d1892e4016bad8af046da88d558efb9d",
+    "data_size": 7293334,
+    "motion_size": 7434182
+  }
 }
