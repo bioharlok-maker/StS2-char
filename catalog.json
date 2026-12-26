@@ -31,16 +31,16 @@
     {
       "id": "Rime",
       "name": "FrostNova — Іскра зими",
-      "version": "0.4.12",
+      "version": "0.5.5",
       "author": "Rime",
-      "description": "Накопичуйте Холод, заморожуйте ворогів і розбивайте кристали. Після смертельного удару FrostNova повертається в зимовій формі. 91 карта, 8 реліквій, 3 зілля. Лише соло.",
+      "description": "Заморожуйте ворогів і розбивайте кристали. Оріпатія посилює крижані атаки ціною здоровʼя. 91 карта, 8 реліквій, 3 зілля. Лише соло.",
       "image": "characters/Rime/preview.png",
       "character_id": "RIME_HERO",
       "min_game_version": "0.115.0",
-      "sha256": "30b1a00d9e4787176bb67c6aa6f9bc22ff9b252ad48873d37606e0fce4752597",
-      "size": 36167223,
+      "sha256": "5053da0c80fd197c4b6cfc79f5dbd77449c287d51fb7ee9c692685ddfb24d7e5",
+      "size": 47028643,
       "parts": [
-        "characters/Rime/Rime-0.4.12.zip.001"
+        "characters/Rime/Rime-0.5.5.zip.001"
       ],
       "replaces": []
     }
