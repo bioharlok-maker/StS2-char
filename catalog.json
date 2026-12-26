@@ -31,16 +31,16 @@
     {
       "id": "Rime",
       "name": "FrostNova — Іскра зими",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "author": "Rime",
       "description": "Заморожуйте ворогів і накопичуйте Крижаний панцир для наступного ходу. Оріпатія посилює атаки ціною здоров’я. 91 карта, 8 реліквій, 3 зілля. Мережева гра в тестуванні.",
       "image": "characters/Rime/preview.png",
       "character_id": "RIME_HERO",
       "min_game_version": "0.115.0",
-      "sha256": "d60da4d5da57ca40c8053750a19a711a12a11b70e45c9669fac526b143a01a71",
-      "size": 51214362,
+      "sha256": "e99d44eb072e4c51c0dd5d92e1d35c55d124c0af9faba09706a1d850facc21a2",
+      "size": 51214460,
       "parts": [
-        "characters/Rime/Rime-0.6.1.zip.001"
+        "characters/Rime/Rime-0.6.2.zip.001"
       ],
       "replaces": []
     }
